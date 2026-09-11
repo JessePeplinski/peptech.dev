@@ -78,6 +78,11 @@ export type BuilderRadarItem = {
 
 export const builderRadarItems: BuilderRadarItem[] = [
   {
+    name: "Hawksworth",
+    href: "https://hawksworth.dev/",
+    note: "Probably one of the best portfolio sites I've seen.",
+  },
+  {
     name: "EverList",
     href: "https://everlist.dev/",
     note:
