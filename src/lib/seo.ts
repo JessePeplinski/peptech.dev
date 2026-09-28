@@ -27,7 +27,7 @@ export const siteMeta = {
     "software engineer",
     "AI-assisted software development",
     "SaaS projects",
-    "TryLaunchLoop",
+    "Postede",
     "The Black Relay",
     "Shop My Farmers Market",
     "Syracuse software engineer",

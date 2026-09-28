@@ -15,7 +15,7 @@ export const siteLinks = {
   allProjects: "https://jessepeplinski.com/projects/",
   pepTechStudios: "https://peptechstudios.com",
   pepReviews: "https://pep.reviews",
-  tryLaunchLoop: "https://trylaunchloop.com",
+  postede: "https://postede.com",
   theBlackRelay: "https://theblackrelay.com",
 };
 
@@ -39,6 +39,7 @@ export type Project = {
   name: string;
   summary: string;
   href: string;
+  logo?: string;
   collaborator?: {
     name: string;
     href: string;
@@ -47,10 +48,11 @@ export type Project = {
 
 export const activeStreamProjects: Project[] = [
   {
-    name: "TryLaunchLoop",
+    name: "Postede",
     summary:
-      "A product that turns GitHub commits and product context into review-ready social posts, so builders can keep shipping without forgetting to share the work.",
-    href: siteLinks.tryLaunchLoop,
+      "An AI-assisted workflow that turns product and business activity into social posts, with one place to review, schedule, and publish them.",
+    href: siteLinks.postede,
+    logo: "/images/postede-arrow.svg",
     collaborator: {
       name: "@thedevdad",
       href: siteLinks.devDadTwitch,

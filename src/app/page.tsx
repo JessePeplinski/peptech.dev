@@ -165,6 +165,15 @@ export default function Home() {
                     rel="noreferrer"
                     className="text-brand-orange underline transition-all hover:brightness-125"
                   >
+                    {project.logo ? (
+                      <Image
+                        src={project.logo}
+                        alt=""
+                        width={28}
+                        height={28}
+                        className="mr-2 inline-block align-middle"
+                      />
+                    ) : null}
                     {project.name}
                   </a>
                 </h3>
