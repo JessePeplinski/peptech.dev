@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Signal orange",
+    "token": "brand-orange",
+    "use": "Logo and active words",
+    "hex": "#FFA500"
+  },
+  {
+    "name": "Burnt orange",
+    "token": "brand-burnt",
+    "use": "Motion trails and gradients",
+    "hex": "#E76D2C"
+  },
+  {
+    "name": "Midnight",
+    "token": "background",
+    "use": "Dark backgrounds and ink",
+    "hex": "#0A0F1A"
+  },
+  {
+    "name": "Frost",
+    "token": "foreground",
+    "use": "Headlines and captions",
+    "hex": "#F1F5F9"
+  }
+]

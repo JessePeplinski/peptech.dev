@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Menu } from "lucide-react";
 import { navItems } from "@/lib/site";
@@ -8,8 +9,9 @@ export function SiteHeader() {
       <nav className="relative mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <Link
           href="/"
-          className="text-lg font-bold transition-opacity hover:opacity-80"
+          className="inline-flex items-center gap-2 text-lg font-bold transition-opacity hover:opacity-80"
         >
+          <Image src="/brand/mark.svg" alt="" width={30} height={30} />
           <span className="gradient-text">peptech.dev</span>
         </Link>
 

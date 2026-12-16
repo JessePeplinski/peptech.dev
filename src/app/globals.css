@@ -11,7 +11,6 @@
   --muted-strong: #94a3b8;
   --brand-orange: #FFA500;
   --brand-burnt: #e76d2c;
-  --brand-teal: #20d3c2;
   --brand-green: #8bd450;
   --color-surface: var(--surface);
   --color-surface-raised: var(--surface-raised);
@@ -34,7 +33,6 @@
   --color-muted-strong: var(--muted-strong);
   --color-brand-orange: var(--brand-orange);
   --color-brand-burnt: var(--brand-burnt);
-  --color-brand-teal: var(--brand-teal);
   --color-brand-green: var(--brand-green);
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;

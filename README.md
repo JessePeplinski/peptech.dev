@@ -48,3 +48,11 @@ npm run build
 ```
 
 The site is hosted on Vercel. DNS is managed in Cloudflare.
+
+## Pep Tech Dev identity
+
+[The brand page](https://peptech.dev/brand) is the reference for the creator identity.
+Edit the artwork in `scripts/brand.mjs`, the site colors in `src/app/globals.css`,
+and the guide in `src/app/brand/usage.md`. Run `npm run brand` with Node and
+Info-ZIP installed, then check in the generated `public/brand/` files with the
+source. Use the SVGs in other projects instead of redrawing the mark.

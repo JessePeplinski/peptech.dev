@@ -1,0 +1,240 @@
+.kit {
+  max-width: 72rem;
+  margin: auto;
+  padding: clamp(3rem, 6vw, 5rem) 1.5rem 6rem;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+.intro,
+.row,
+.kit figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.intro {
+  margin-bottom: 2.5rem;
+  align-items: end;
+}
+.kit p {
+  color: var(--muted-strong);
+  line-height: 1.65;
+}
+.kit .kicker,
+.files,
+.download small,
+.kit code {
+  font: 600 0.8rem/1.4 var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.kit .kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+.kit h1 span,
+.kit .kicker,
+.files a:hover,
+.guide {
+  color: var(--brand-orange);
+}
+.kit h1 {
+  font-size: clamp(3.6rem, 7vw, 6rem);
+  font-weight: 800;
+  letter-spacing: -0.075em;
+  line-height: 1;
+  margin: 0.65rem 0 1rem;
+}
+.kit a,
+.files {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.kit .download {
+  background: var(--brand-orange);
+  color: var(--background);
+  border-radius: 0.55rem;
+  gap: 0.75rem;
+  padding: 0.95rem 1.25rem;
+  font-weight: 750;
+}
+.download small {
+  border-left: 1px solid #0004;
+  padding-left: 0.75rem;
+}
+.download:hover {
+  background: #ffc04d;
+}
+.hero,
+.sample {
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.hero {
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr);
+  aspect-ratio: 3.25;
+  min-height: 170px;
+  background:
+    linear-gradient(#7399cc10 1px, transparent 1px) center / 32px 32px,
+    linear-gradient(90deg, #7399cc10 1px, transparent 1px) center / 32px 32px,
+    radial-gradient(ellipse at center, #18253d, #0a0f1a 90%);
+}
+.guides {
+  width: 73%;
+  position: relative;
+}
+.guides img {
+  width: 100%;
+  height: auto;
+}
+.guides::before,
+.guides::after {
+  content: "";
+  position: absolute;
+  border: 0 dashed #8ba7cc55;
+  pointer-events: none;
+}
+.guides::before {
+  inset: 0 -24%;
+  border-block-width: 1px;
+}
+.guides::after {
+  inset: -175% 0;
+  border-inline-width: 1px;
+}
+.kit figcaption {
+  padding: 1rem 0;
+  font-size: 0.925rem;
+  font-weight: 650;
+}
+.kit .files {
+  gap: 1rem;
+  color: var(--muted-strong);
+}
+.assets,
+.notes,
+.swatches {
+  display: grid;
+  gap: 1.5rem;
+}
+.assets {
+  grid-template-columns: repeat(6, 1fr);
+  margin-top: 1.25rem;
+}
+.assets figure {
+  grid-column: span 2;
+}
+.assets figure:first-child {
+  grid-column: span 4;
+}
+.sample {
+  height: clamp(180px, 19vw, 248px);
+}
+.sample img {
+  height: 52%;
+  width: auto;
+}
+.assets figure:first-child img {
+  width: 82%;
+  height: auto;
+}
+.assets figure:nth-child(3) img {
+  border-radius: 50%;
+  height: 71%;
+}
+.section {
+  margin-top: 3rem;
+  border-top: 1px solid var(--border);
+  padding-top: 2.5rem;
+}
+.kit h2 {
+  font-size: 2rem;
+  font-weight: 750;
+  letter-spacing: -0.045em;
+}
+.swatches {
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 1.5rem;
+  gap: 1rem;
+}
+.swatches li div {
+  height: 7rem;
+  border: 1px solid #ffffff25;
+  border-radius: 0.6rem;
+  margin-bottom: 0.8rem;
+}
+.swatches code {
+  display: block;
+  color: var(--brand-orange);
+  margin: 0.3rem 0;
+}
+.swatches p {
+  font-size: 0.85rem;
+}
+.notes {
+  grid-template-columns: repeat(3, 1fr);
+  margin: 1.5rem 0;
+}
+.kit h3 {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.guide {
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.guide:hover {
+  text-decoration: underline;
+}
+@media (max-width: 900px) {
+  .assets,
+  .swatches {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .assets figure {
+    grid-column: span 1;
+  }
+  .assets figure:first-child {
+    grid-column: span 2;
+  }
+  .notes {
+    grid-template-columns: 1fr;
+  }
+  .intro {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+@media (max-width: 540px) {
+  .hero {
+    aspect-ratio: auto;
+  }
+  .guides {
+    width: 86%;
+  }
+  .assets {
+    gap: 0.9rem;
+  }
+  .sample {
+    height: 140px;
+  }
+  .sample img {
+    max-width: 100%;
+  }
+  .kit figcaption {
+    gap: 0.5rem;
+    font-size: 0.85rem;
+  }
+  .kit .files {
+    gap: 0.75rem;
+  }
+  .assets figcaption {
+    flex-direction: column;
+    align-items: start;
+  }
+}

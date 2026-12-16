@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ["", "/merch"].map((path) => ({
+  return ["", "/merch", "/brand"].map((path) => ({
     url: `https://peptech.dev${path}`,
     lastModified: new Date(),
     changeFrequency: path === "" ? "weekly" : "monthly",
