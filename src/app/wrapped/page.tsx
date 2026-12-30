@@ -1,9 +1,17 @@
 import type { Metadata } from "next";
+import { siteMeta } from "@/lib/seo";
 import Recap from "./recap";
 
-const title = "Our year in chat · 2026 Twitch Wrapped";
+const title = "Our year on Twitch · Pep Tech Dev Wrapped 2026";
 const description =
-  "From my first stream with Brent to 45,350 messages. A thank-you to the Pep Tech Dev community.";
+  "I started streaming to build things with Brent. Then you all showed up. Relive the year and find your name in the credits.";
+const preview = {
+  url: "/wrapped/social-2026.png",
+  width: 1200,
+  height: 630,
+  type: "image/png",
+  alt: "Pep Tech Dev’s 2026 Twitch recap. A pixel heart glows on a retro monitor beside 45,350 messages and 470 chatters.",
+};
 
 export const metadata: Metadata = {
   title,
@@ -13,13 +21,17 @@ export const metadata: Metadata = {
     title,
     description,
     url: "/wrapped",
-    images: ["/wrapped/heart.webp"],
+    type: "website",
+    siteName: siteMeta.name,
+    images: [preview],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    site: siteMeta.handle,
+    creator: siteMeta.handle,
     title,
     description,
-    images: ["/wrapped/heart.webp"],
+    images: [preview],
   },
   robots: { index: false, follow: false },
 };
